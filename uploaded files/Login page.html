@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+"
+        <title>Login Page</title>
+        <style>
+            .card{
+                min-height: 500px;
+                width: 400px;
+                background-color: white;  
+                box-shadow: 0px 0px 6px rgb(181, 132, 132); 
+            }
+            body{
+                display: flex;  
+                justify-content: center; 
+                align-items:center ;         
+            }
+            .h1{
+                text-align: center;
+                color: black;
+                font-size: 40px; 
+                margin-top: 50px; 
+                font-weight: bold;             
+            }
+            .h2{
+                text-align: center;
+                font-size: 20px;
+                color: black;
+            }
+            .b1{
+                height: 30px;
+                width: 350px;
+                background-color: white;
+                box-shadow: 0px 0px 4px rgb(119, 63, 63);
+                margin-top: 20px;
+                margin-left: 25px;
+                display: flex;
+                align-items: center;
+                box-sizing:border-box;
+            }
+            .b2{
+                height: 30px;
+                width: 350px;
+                background-color: white;
+                box-shadow: 0px 0px 4px rgb(119, 63, 63);
+                margin-top: 30px;
+                margin-left: 25px;
+                display: flex; 
+                align-items: center;   
+                box-sizing:border-box;       
+            }
+            input{
+                height: 30px;
+                flex: 1;
+                color: black;
+                box-sizing:border-box;
+                border: none;
+                outline: none;
+            }
+            .remember-forget{
+                font-size: 20px;
+                color: black;
+                justify-content: space-between;
+                margin-left: 20px;
+                margin-top: 10px;
+                font-weight: bold;
+                display: flex;
+
+            }        
+            input[type="checkbox"]{
+                width: auto;
+                height: auto;
+            }
+            button{
+                height: 30px;
+                width: 360px;
+                background-color: rgb(103, 19, 229);
+                margin-top: 20px;
+                margin-left: 25px;
+                color: white;
+                font-size: 15px;
+                border-top-left-radius: 5px;
+                border-top-right-radius: 5px;
+                border-bottom-left-radius: 5px;
+                border-bottom-right-radius: 5px;
+            }
+            button:hover{
+                background-color: red;
+            }
+            .or{
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                margin-top: 10px;
+            }
+            .or::after,
+            .or::before{
+                content: "";
+                flex: 1;  
+                height: 1px;
+                background: black;
+                
+            }
+            .button{
+                height: 30px;
+                width: 360px;
+                background-color: rgb(238, 236, 241);
+                margin-top: 20px;
+                margin-left: 25px;
+                color: rgb(10, 8, 8);
+                font-size: 15px;
+                border-top-left-radius: 5px;
+                border-top-right-radius: 5px;
+                border-bottom-left-radius: 5px;
+                border-bottom-right-radius: 5px;
+            }
+            .button:hover{
+                background-color: rgb(123, 25, 151);
+            }
+            .h3{
+                font-size: 15px;
+                color: black;
+                margin-top: 30px;
+                margin-left: 100px;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <div class="body">
+                <div class="h1">Welcome Back</div>
+
+                <div class="h2">Login to your account</div>
+
+                <div class="b1">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <input type="text" placeholder="Email or Username">
+                </div>
+
+                <div class="b2">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Password">
+                </div>
+
+                <div class="remember-forget">
+                    <label class="remember-me">
+                       <input type="checkbox">Remember me
+                    </label>
+                    <a href="#">Forget Password?</a>
+                </div>
+
+                <button>Login</button>
+
+                <div class="or">
+                    <span>OR</span>
+                </div>
+
+                <button class="button">Continue with Google</button>
+
+                <div class="h3">Don't have an account? <a href="#">Sign Up</a></div>
+            </div>            
+        </div>
+    </body>
+    
+</html>
